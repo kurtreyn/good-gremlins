@@ -1,0 +1,19 @@
+{
+  "name": "good-gremlins",
+  "version": "1.0.0",
+  "description": "a collection of handy javascript tools",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kurtreyn/good-gremlins.git"
+  },
+  "author": "Kurt Reynolds",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kurtreyn/good-gremlins/issues"
+  },
+  "homepage": "https://github.com/kurtreyn/good-gremlins#readme"
+}
